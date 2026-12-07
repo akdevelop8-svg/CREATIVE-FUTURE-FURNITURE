@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { Suspense, lazy, useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
@@ -44,11 +44,24 @@ const AdminPreviewPage = lazy(() =>
   import('./pages/AdminPreviewPage').then((m) => ({ default: m.AdminPreviewPage })),
 );
 
-const PageFallback: React.FC = () => <ShowroomLoader variant="page" />;
-
 const AppShell: React.FC = () => {
   const { currentPath, t, products, lang } = useApp();
   const [showIntroLoader, setShowIntroLoader] = useState(true);
+  const [showPageLoader, setShowPageLoader] = useState(false);
+  const previousPathRef = useRef(currentPath);
+
+  useEffect(() => {
+    if (previousPathRef.current === currentPath) return;
+
+    previousPathRef.current = currentPath;
+    setShowPageLoader(true);
+
+    const pageLoaderTimer = window.setTimeout(() => {
+      setShowPageLoader(false);
+    }, 2000);
+
+    return () => window.clearTimeout(pageLoaderTimer);
+  }, [currentPath]);
 
   useEffect(() => {
     const titleSuffix = 'CREATIVE FUTURE FURNITURE';
@@ -112,7 +125,7 @@ const AppShell: React.FC = () => {
       <Header />
       <main className="flex-1">
         <div key={currentPath} className="page-enter">
-          <Suspense fallback={<PageFallback />}>{renderPage()}</Suspense>
+          <Suspense fallback={null}>{renderPage()}</Suspense>
         </div>
       </main>
       <Footer />
@@ -123,6 +136,11 @@ const AppShell: React.FC = () => {
       <SearchModal />
       <JournalModal />
       <ToastContainer />
+      {showPageLoader && (
+        <div className="fixed inset-0 z-40">
+          <ShowroomLoader variant="page" />
+        </div>
+      )}
       {showIntroLoader && (
         <ShowroomLoader variant="intro" onDone={() => setShowIntroLoader(false)} />
       )}
