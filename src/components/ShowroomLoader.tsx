@@ -16,12 +16,9 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
   useEffect(() => {
     if (variant !== 'intro') return undefined;
 
-    const prefersReduced =
-      typeof window !== 'undefined' &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const holdMs = prefersReduced ? 120 : 880;
-    const fadeMs = prefersReduced ? 100 : 380;
+    // Keep the intro loader visible for 7.6s, then fade for 0.4s (8s total).
+    const holdMs = 7600;
+    const fadeMs = 400;
 
     const exitTimer = window.setTimeout(() => {
       setExiting(true);
@@ -108,7 +105,7 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
       role="status"
       aria-live="polite"
       aria-label={t.nav.loadingShowcase}
-      className="min-h-[60vh] bg-[#F6F2EA] flex flex-col items-center justify-center px-4 py-16 text-center"
+      className="min-h-screen bg-[#F6F2EA] flex flex-col items-center justify-center px-4 py-16 text-center"
     >
       <div className="relative h-22 w-22 flex items-center justify-center">
         <span
