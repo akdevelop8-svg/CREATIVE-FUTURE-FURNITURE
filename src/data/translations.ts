@@ -32,7 +32,7 @@ export const translations = {
       loadingShowcase: 'Preparing Showroom',
     },
     hero: {
-      eyebrow: 'Bethel, Addis Ababa · Est. 2010 E.C.',
+      eyebrow: 'Bole, Addis Ababa · Est. 2010 E.C.',
       headline: 'Furniture That Makes Every Space Feel Special.',
       subheading:
         'Thoughtful design, everyday comfort, and solid timber craftsmanship for modern homes and offices.',
@@ -42,7 +42,7 @@ export const translations = {
     home: {
       introTitle: 'Thoughtful Craftsmanship for Modern Living',
       introBody:
-        'Founded in Bethel, Addis Ababa in 2010 E.C., Creative Future Furniture blends clean architectural lines with everyday comfort for modern homes and workspaces.',
+        'Founded in Bole, Addis Ababa in 2010 E.C., ጮራ blends clean architectural lines with everyday comfort for modern homes and workspaces.',
       categoriesKicker: 'Curated Rooms',
       categoriesTitle: 'Explore by Space',
       viewAllCategories: 'All Categories',
@@ -57,7 +57,7 @@ export const translations = {
       customKicker: 'Bespoke Studio',
       customTitle: 'Custom Pieces Tailored to Your Room',
       customBody:
-        'Need custom dimensions, fabrics, or built-in cabinetry? Request a consultation with our Bethel workshop.',
+        'Need custom dimensions, fabrics, or built-in cabinetry? Request a consultation with our Bole workshop.',
       customCta: 'Request Custom Design',
       conceptsKicker: 'Spatial Inspiration',
       conceptsTitle: 'Interior Design Concepts',
@@ -71,10 +71,10 @@ export const translations = {
       readArticle: 'Read Article',
       newsletterTitle: 'Seasonal Design Updates',
       newsletterBody:
-        'Receive illustrative showroom highlights, space-planning guides, and new concepts from Bethel.',
+        'Receive illustrative showroom highlights, space-planning guides, and new concepts from Bole.',
       newsletterPlaceholder: 'Enter your email address',
       newsletterButton: 'Subscribe',
-      newsletterSuccess: 'Demo subscription saved locally. Thank you for exploring Creative Future Furniture.',
+      newsletterSuccess: 'Demo subscription saved locally. Thank you for exploring ጮራ.',
       newsletterInvalid: 'Please enter a valid email address.',
     },
     shop: {
@@ -141,13 +141,13 @@ export const translations = {
     },
     story: {
       kicker: 'Our Story · Est. 2010 E.C.',
-      title: 'Rooted in Bethel, Designed for Everyday Life',
+      title: 'Rooted in Bole, Designed for Everyday Life',
       lead:
-        'Creative Future Furniture is a furniture brand based in Bethel, Addis Ababa, established in 2010 E.C. We bring together thoughtful design, everyday comfort and practical functionality to create inspiring furniture concepts for modern homes and workspaces.',
+        'ጮራ is a furniture brand based in Bole, Addis Ababa, established in 2010 E.C. We bring together thoughtful design, everyday comfort and practical functionality to create inspiring furniture concepts for modern homes and workspaces.',
       establishedLabel: 'Established',
       establishedValue: '2010 E.C. (Ethiopian Calendar)',
       locationLabel: 'Showroom & Roots',
-      locationValue: 'Bethel, Addis Ababa, Ethiopia',
+      locationValue: 'Bole, Addis Ababa, Ethiopia',
       focusLabel: 'Core Craft',
       focusValue: 'Residential & Workspace Furniture',
       visionTitle: 'Our Vision',
@@ -224,8 +224,8 @@ export const translations = {
     },
     contact: {
       kicker: 'Visit & Connect',
-      title: 'Contact Creative Future Furniture',
-      subtitle: 'Located in Bethel, Addis Ababa, Ethiopia. Reach out with inquiries or showroom visit plans.',
+      title: 'Contact ጮራ',
+      subtitle: 'Located in Bole, Addis Ababa, Ethiopia. Reach out with inquiries or showroom visit plans.',
       infoTitle: 'Showroom Information',
       addressLabel: 'Location',
       addressValue: 'Bole, Addis Ababa, Ethiopia',
@@ -332,11 +332,11 @@ export const translations = {
       catalogReset: 'Demo catalog restored to defaults',
     },
     footer: {
-      summary: 'Modern furniture craftsmanship from Bethel, Addis Ababa — established 2010 E.C.',
+      summary: 'Modern furniture craftsmanship from Bole, Addis Ababa — established 2010 E.C.',
       explore: 'Explore',
       services: 'Studio & Info',
       showroom: 'Showroom',
-      copyright: '© {year} CREATIVE FUTURE FURNITURE. All rights reserved.',
+      copyright: '© {year} ጮራ. All rights reserved.',
       adminLink: 'Demo Admin Preview',
     },
   },
@@ -346,7 +346,7 @@ export const translations = {
       tagline: 'Art of Glow',
       established: 'ተመሰረተ 2010 ዓ.ም',
       location: 'ቦሌ፣ አዲስ አበባ፣ ኢትዮጵያ',
-      announcement: 'ቤቴል፣ አዲስ አበባ · ተመሰረተ 2010 ዓ.ም · ለአኗኗርዎ የተዘጋጀ የቤት ዕቃ።',
+      announcement: 'ጮራ · ቦሌ፣ አዲስ አበባ · Art of Glow',
       demoNote: 'የማሳያ ድረ-ገጽ፡ የተዘረዘሩት ዕቃዎች፣ መጠኖች እና የብር ዋጋዎች ለማሳያ የቀረቡ ናሙናዎች ናቸው።',
     },
     nav: {
@@ -370,7 +370,7 @@ export const translations = {
       loadingShowcase: 'ማሳያው በመዘጋጀት ላይ ነው',
     },
     hero: {
-      eyebrow: 'ቤቴል፣ አዲስ አበባ · ተመሰረተ 2010 ዓ.ም',
+      eyebrow: 'ቦሌ፣ አዲስ አበባ · ተመሰረተ 2010 ዓ.ም',
       headline: 'እያንዳንዱን ክፍል ልዩ የሚያደርጉ የቤት ዕቃዎች።',
       subheading: 'ለቤትዎና ለቢሮዎ ምቾትን፣ ውበትን እና ጠንካራ የእንጨት ጥበብን የሚያዋህዱ ዘመናዊ ዲዛይኖች።',
       ctaPrimary: 'ስብስቡን ያስሱ',
@@ -379,7 +379,7 @@ export const translations = {
     home: {
       introTitle: 'ለዘመናዊ ኑሮ የታሰበ ጥበብ',
       introBody:
-        'በ2010 ዓ.ም በአዲስ አበባ፣ ቤቴል የተመሰረተው CREATIVE FUTURE FURNITURE ዘመናዊ ዲዛይንንና የዕለት ተዕለት ምቾትን ለቤትና ለቢሮ ያቀርባል።',
+        'በ2010 ዓ.ም በአዲስ አበባ፣ ቦሌ የተመሰረተው ጮራ ዘመናዊ ዲዛይንንና የዕለት ተዕለት ምቾትን ለቤትና ለቢሮ ያቀርባል።',
       categoriesKicker: 'የተመረጡ ክፍሎች',
       categoriesTitle: 'በክፍል ይፈልጉ',
       viewAllCategories: 'ሁሉም ምድቦች',
@@ -393,7 +393,7 @@ export const translations = {
       customKicker: 'ልዩ የዲዛይን ስቱዲዮ',
       customTitle: 'ለክፍልዎ ልክ የተሰሩ ልዩ ዕቃዎች',
       customBody:
-        'የክፍልዎ መጠን ወይም ልዩ የኩሽናና የቁም ሳጥን ፍላጎት አለዎት? ከቤቴል ስቱዲዮአችን የዲዛይን ምክክር ይጠይቁ።',
+        'የክፍልዎ መጠን ወይም ልዩ የኩሽናና የቁም ሳጥን ፍላጎት አለዎት? ከቦሌ ስቱዲዮአችን የዲዛይን ምክክር ይጠይቁ።',
       customCta: 'ልዩ ዲዛይን ይጠይቁ',
       conceptsKicker: 'የውስጥ ዲዛይን ሀሳቦች',
       conceptsTitle: 'የክፍል አደረጃጀት ፅንሰ-ሀሳቦች',
@@ -406,7 +406,7 @@ export const translations = {
       journalTitle: 'ስለ ቁሳቁስ እና የክፍል ውበት ማስታወሻዎች',
       readArticle: 'ሙሉውን ያንብቡ',
       newsletterTitle: 'አዳዲስ የዲዛይን ሀሳቦችን ያግኙ',
-      newsletterBody: 'ከቤቴል፣ አዲስ አበባ የሚቀርቡ የማሳያ መረጃዎችንና የክፍል አደረጃጀት ሀሳቦችን ይቀበሉ።',
+      newsletterBody: 'ከቦሌ፣ አዲስ አበባ የሚቀርቡ የማሳያ መረጃዎችንና የክፍል አደረጃጀት ሀሳቦችን ይቀበሉ።',
       newsletterPlaceholder: 'ኢሜይልዎን ያስገቡ',
       newsletterButton: 'ይመዝገቡ',
       newsletterSuccess: 'የማሳያ ምዝገባዎ በዚህ መሳሪያ ላይ ተቀምጧል። እናመሰግናለን።',
@@ -475,13 +475,13 @@ export const translations = {
     },
     story: {
       kicker: 'ታሪካችን · ተመሰረተ 2010 ዓ.ም',
-      title: 'በቤቴል የተመሰረተ፣ ለዕለት ተዕለት ኑሮ የተነደፈ',
+      title: 'በቦሌ የተመሰረተ፣ ለዕለት ተዕለት ኑሮ የተነደፈ',
       lead:
-        'CREATIVE FUTURE FURNITURE በ2010 ዓ.ም በአዲስ አበባ፣ ቤቴል የተመሰረተ የፈርኒቸር ብራንድ ነው። ዘመናዊ ዲዛይንን፣ የዕለት ተዕለት ምቾትን እና ተግባራዊነትን በማጣመር ለቤትና ለሥራ ቦታዎች የሚስማሙ የFurniture ሀሳቦችን ያቀርባል።',
+        'ጮራ በ2010 ዓ.ም በአዲስ አበባ፣ ቦሌ የተመሰረተ የፈርኒቸር ብራንድ ነው። ዘመናዊ ዲዛይንን፣ የዕለት ተዕለት ምቾትን እና ተግባራዊነትን በማጣመር ለቤትና ለሥራ ቦታዎች የሚስማሙ የFurniture ሀሳቦችን ያቀርባል።',
       establishedLabel: 'የተመሰረተበት ዓመት',
       establishedValue: '2010 ዓ.ም (በኢትዮጵያ አቆጣጠር)',
       locationLabel: 'መገኛ ቦታ',
-      locationValue: 'ቤቴል፣ አዲስ አበባ፣ ኢትዮጵያ',
+      locationValue: 'ቦሌ፣ አዲስ አበባ፣ ኢትዮጵያ',
       focusLabel: 'ዋና ትኩረት',
       focusValue: 'የመኖሪያና የሥራ ቦታ ፈርኒቸር',
       visionTitle: 'ራዕያችን',
@@ -552,8 +552,8 @@ export const translations = {
     },
     contact: {
       kicker: 'መገኛ እና ግንኙነት',
-      title: 'CREATIVE FUTURE FURNITUREን ያግኙ',
-      subtitle: 'ቤቴል፣ አዲስ አበባ፣ ኢትዮጵያ። ለጥያቄዎች ወይም የማሳያ ጉብኝት መልዕክት ይላኩ።',
+      title: 'ጮራን ያግኙ',
+      subtitle: 'ቦሌ፣ አዲስ አበባ፣ ኢትዮጵያ። ለጥያቄዎች ወይም የማሳያ ጉብኝት መልዕክት ይላኩ።',
       infoTitle: 'የመገኛ መረጃ',
       addressLabel: 'አድራሻ',
       addressValue: 'ቦሌ፣ አዲስ አበባ፣ ኢትዮጵያ',
@@ -656,11 +656,11 @@ export const translations = {
       catalogReset: 'የማሳያ ካታሎጉ ወደ መጀመሪያው ተመልሷል',
     },
     footer: {
-      summary: 'በ2010 ዓ.ም በአዲስ አበባ፣ ቤቴል የተመሰረተ ዘመናዊ የቤትና የቢሮ ዕቃዎች ስቱዲዮ።',
+      summary: 'በ2010 ዓ.ም በአዲስ አበባ፣ ቦሌ የተመሰረተ ዘመናዊ የቤትና የቢሮ ዕቃዎች ስቱዲዮ።',
       explore: 'ያስሱ',
       services: 'ስቱዲዮ እና መረጃ',
       showroom: 'መገኛ',
-      copyright: '© {year} CREATIVE FUTURE FURNITURE። መብቱ በህግ የተጠበቀ ነው።',
+      copyright: '© {year} ጮራ። መብቱ በህግ የተጠበቀ ነው።',
       adminLink: 'የአስተዳዳሪ ማሳያ',
     },
   },
