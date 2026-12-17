@@ -12,36 +12,17 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   onDark = false,
 }) => {
   const frameDimensions =
-    size === 'sm' ? 'h-9 w-9' : size === 'lg' ? 'h-16 w-16' : 'h-11 w-11';
+    size === 'sm' ? 'h-10 w-10' : size === 'lg' ? 'h-20 w-20' : 'h-14 w-14';
 
   return (
     <span className="inline-flex items-center gap-3 shrink-0">
-      <span
-        className={`${frameDimensions} relative overflow-hidden rounded-sm bg-[#0B2D52] ring-1 ring-[#C5C8CC]/30 shrink-0 flex items-center justify-center`}
-      >
-        <img
-          src="/assets/aistudio/IMG_20261206_120300_387_52be3dc8.jpg"
-          alt="CREATIVE FUTURE FURNITURE official emblem"
-          className="h-full w-full object-contain"
-          referrerPolicy="no-referrer"
-        />
+      <span className={`${frameDimensions} relative overflow-hidden rounded-full bg-[#FFF1BD] ring-2 ring-[#D99A00]/60 shadow-md shrink-0 flex items-center justify-center`}>
+        <img src="/images/choora-art-of-glow.svg" alt="ጮራ — Art of Glow emblem" className="h-full w-full object-contain" />
       </span>
       {showTextLockup && (
-        <span className="hidden sm:flex flex-col leading-none text-left">
-          <span
-            className={`font-sans text-xs sm:text-sm font-semibold tracking-[0.14em] whitespace-nowrap ${
-              onDark ? 'text-white' : 'text-[#0B2D52]'
-            }`}
-          >
-            CREATIVE FUTURE
-          </span>
-          <span
-            className={`font-sans text-[10px] font-medium tracking-[0.26em] mt-1 whitespace-nowrap ${
-              onDark ? 'text-[#C5C8CC]' : 'text-[#20242B]/70'
-            }`}
-          >
-            FURNITURE
-          </span>
+        <span className="flex flex-col leading-none text-left">
+          <span className={`font-display text-xl sm:text-2xl font-bold tracking-wide whitespace-nowrap ${onDark ? 'text-[#FFE6A0]' : 'text-[#704400]'}`}>ጮራ</span>
+          <span className={`font-sans text-[9px] sm:text-[10px] font-semibold tracking-[0.22em] mt-1 whitespace-nowrap ${onDark ? 'text-[#F8D978]' : 'text-[#9A6500]'}`}>ART OF GLOW</span>
         </span>
       )}
     </span>
