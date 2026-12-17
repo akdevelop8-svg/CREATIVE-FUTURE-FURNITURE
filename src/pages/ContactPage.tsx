@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Calendar, CheckCircle2, Clock, MapPin } from 'lucide-react';
+import { Calendar, CheckCircle2, Clock, MapPin, Phone } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import type { ContactFormData } from '../types/furniture';
 import { validateEmail, validatePhone } from '../utils/cartLogic';
@@ -93,11 +93,13 @@ export const ContactPage: React.FC = () => {
               <p className="text-xs text-[#20242B]/75 leading-relaxed">
                 {t.contact.channelsNote}
               </p>
-              <div className="mt-3 space-y-1.5 text-xs text-[#20242B]/75 bg-[#F6F2EA] p-3.5 border border-[#C5C8CC]/50">
-                <p>{t.contact.placeholderPhone}</p>
-                <p>{t.contact.placeholderEmail}</p>
-                <p>{t.contact.placeholderSocial}</p>
-              </div>
+              <a
+                href="tel:+251909701780"
+                className="mt-3 inline-flex items-center gap-2 bg-[#F6F2EA] px-4 py-3 text-sm font-semibold text-[#704400] border border-[#E6C66B] hover:bg-[#FFF1BD] transition-colors"
+              >
+                <Phone className="h-4 w-4" />
+                {t.contact.placeholderPhone}
+              </a>
             </div>
           </div>
 
