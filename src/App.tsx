@@ -64,7 +64,7 @@ const AppShell: React.FC = () => {
   }, [currentPath]);
 
   useEffect(() => {
-    const titleSuffix = 'CREATIVE FUTURE FURNITURE';
+    const titleSuffix = 'ጮራ — Art of Glow';
     if (currentPath.startsWith('/product/')) {
       const slug = currentPath.replace('/product/', '');
       const matched = products.find((p) => p.slug === slug);
