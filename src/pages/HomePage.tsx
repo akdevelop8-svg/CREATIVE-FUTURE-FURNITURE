@@ -75,7 +75,7 @@ export const HomePage: React.FC = () => {
               <div className="relative aspect-[16/10] w-full overflow-hidden border border-white/15 bg-[#071F3A] shadow-2xl">
                 <ResilientImage
                   src={HERO_IMAGE_URL}
-                  alt="Creative Future Furniture luxury living room showcase"
+                  alt="ጮራ Art of Glow luxury living room furniture showcase"
                   eager
                   className="h-full w-full object-cover"
                 />
