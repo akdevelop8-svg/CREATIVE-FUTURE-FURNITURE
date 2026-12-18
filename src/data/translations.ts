@@ -15,7 +15,7 @@ export const translations = {
       home: 'Home',
       shop: 'Shop',
       categories: 'Categories',
-      ourStory: 'Our Story',
+      ourStory: 'About Us',
       projects: 'Our Projects',
       customDesign: 'Custom Design',
       contact: 'Contact',
@@ -37,7 +37,7 @@ export const translations = {
       subheading:
         'Thoughtful design, everyday comfort, and solid timber craftsmanship for modern homes and offices.',
       ctaPrimary: 'Explore Collection',
-      ctaSecondary: 'Discover Our Story',
+      ctaSecondary: 'About Us',
     },
     home: {
       introTitle: 'Thoughtful Craftsmanship for Modern Living',
@@ -140,10 +140,10 @@ export const translations = {
       piecesAvailable: '{count} pieces',
     },
     story: {
-      kicker: 'Our Story · Est. 2010 E.C.',
-      title: 'Rooted in Bole, Designed for Everyday Life',
+      kicker: 'ABOUT US · ART OF GLOW · EST. 2010 E.C.',
+      title: 'About ጮራ — Art of Glow',
       lead:
-        'ጮራ is a furniture brand based in Bole, Addis Ababa, established in 2010 E.C. We bring together thoughtful design, everyday comfort and practical functionality to create inspiring furniture concepts for modern homes and workspaces.',
+        'ጮራ — Art of Glow is a furniture brand based in Bole, Addis Ababa, established in 2010 E.C. Our collection brings thoughtful design, everyday comfort and practical functionality to modern homes and workspaces.',
       establishedLabel: 'Established',
       establishedValue: '2010 E.C. (Ethiopian Calendar)',
       locationLabel: 'Showroom & Roots',
@@ -373,7 +373,7 @@ export const translations = {
       headline: 'እያንዳንዱን ክፍል ልዩ የሚያደርጉ የቤት ዕቃዎች።',
       subheading: 'ለቤትዎና ለቢሮዎ ምቾትን፣ ውበትን እና ጠንካራ የእንጨት ጥበብን የሚያዋህዱ ዘመናዊ ዲዛይኖች።',
       ctaPrimary: 'ስብስቡን ያስሱ',
-      ctaSecondary: 'ታሪካችንን ይወቁ',
+      ctaSecondary: 'ስለ እኛ',
     },
     home: {
       introTitle: 'ለዘመናዊ ኑሮ የታሰበ ጥበብ',
@@ -473,10 +473,10 @@ export const translations = {
       piecesAvailable: '{count} ዕቃዎች',
     },
     story: {
-      kicker: 'ታሪካችን · ተመሰረተ 2010 ዓ.ም',
-      title: 'በቦሌ የተመሰረተ፣ ለዕለት ተዕለት ኑሮ የተነደፈ',
+      kicker: 'ስለ እኛ · ART OF GLOW · ተመሰረተ 2010 ዓ.ም',
+      title: 'ስለ ጮራ — Art of Glow',
       lead:
-        'ጮራ በ2010 ዓ.ም በአዲስ አበባ፣ ቦሌ የተመሰረተ የፈርኒቸር ብራንድ ነው። ዘመናዊ ዲዛይንን፣ የዕለት ተዕለት ምቾትን እና ተግባራዊነትን በማጣመር ለቤትና ለሥራ ቦታዎች የሚስማሙ የFurniture ሀሳቦችን ያቀርባል።',
+        'ጮራ — Art of Glow በ2010 ዓ.ም በአዲስ አበባ፣ ቦሌ የተመሰረተ የፈርኒቸር ብራንድ ነው። ዘመናዊ ዲዛይንን፣ የዕለት ተዕለት ምቾትን እና ተግባራዊነትን ለቤትና ለሥራ ቦታዎች ያቀርባል።',
       establishedLabel: 'የተመሰረተበት ዓመት',
       establishedValue: '2010 ዓ.ም (በኢትዮጵያ አቆጣጠር)',
       locationLabel: 'መገኛ ቦታ',
