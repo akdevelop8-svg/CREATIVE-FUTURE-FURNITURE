@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { ResilientImage } from '../components/ResilientImage';
+import { BrandLogo } from '../components/BrandLogo';
 import { useApp } from '../context/AppContext';
 import { FAQ_ITEMS, HERO_IMAGE_URL } from '../data/products';
 
@@ -14,7 +15,8 @@ export const OurStoryPage: React.FC = () => {
       <section className="bg-[#0B2D52] text-white py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#C5C8CC]">
+            <BrandLogo size="md" showTextLockup onDark />
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-[#FFE6A0]">
               {t.story.kicker}
             </p>
             <h1 className="font-display text-4xl sm:text-5xl font-semibold text-white leading-tight">
@@ -26,7 +28,7 @@ export const OurStoryPage: React.FC = () => {
             <div className="aspect-[16/10] overflow-hidden border border-white/15 bg-[#071F3A]">
               <ResilientImage
                 src={HERO_IMAGE_URL}
-                alt="Creative Future Furniture showroom aesthetic"
+                alt="ጮራ Art of Glow furniture showroom in Bole"
                 eager
                 className="h-full w-full object-cover"
               />
