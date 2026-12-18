@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useApp } from '../context/AppContext';
+import { BrandLogo } from './BrandLogo';
 
 interface ShowroomLoaderProps {
   variant?: 'intro' | 'page';
@@ -16,8 +17,8 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
   useEffect(() => {
     if (variant !== 'intro') return undefined;
 
-    // Keep the intro loader visible for 7.6s, then fade for 0.4s (8s total).
-    const holdMs = 7600;
+    // Keep the branded intro brief, then fade it out.
+    const holdMs = 1800;
     const fadeMs = 400;
 
     const exitTimer = window.setTimeout(() => {
@@ -40,7 +41,7 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
         role="status"
         aria-live="polite"
         aria-label={t.nav.loadingShowcase}
-        className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#0B2D52] px-6 text-white transition-all duration-400 ease-out ${
+        className={`fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#482B00] px-6 text-white transition-all duration-400 ease-out ${
           exiting ? 'opacity-0 -translate-y-2 pointer-events-none' : 'opacity-100 translate-y-0'
         }`}
       >
@@ -50,7 +51,7 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
           className="pointer-events-none absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage:
-              'linear-gradient(to right, #C5C8CC 1px, transparent 1px), linear-gradient(to bottom, #C5C8CC 1px, transparent 1px)',
+              'linear-gradient(to right, #FFE6A0 1px, transparent 1px), linear-gradient(to bottom, #FFE6A0 1px, transparent 1px)',
             backgroundSize: '64px 64px',
           }}
         />
@@ -60,30 +61,23 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
           <div className="relative h-28 w-28 flex items-center justify-center">
             <span
               aria-hidden="true"
-              className="absolute inset-0 rounded-full border border-[#C5C8CC]/20 border-t-[#C43D36] border-r-[#C43D36]/75 animate-[loaderOrbitSlow_1.8s_cubic-bezier(0.45,0.05,0.55,0.95)_infinite]"
+              className="absolute inset-0 rounded-full border border-[#FFE6A0]/30 border-t-[#D99A00] border-r-[#D99A00]/75 animate-[loaderOrbitSlow_1.8s_cubic-bezier(0.45,0.05,0.55,0.95)_infinite]"
             />
             <span
               aria-hidden="true"
-              className="absolute inset-2.5 rounded-full border border-white/15 border-b-[#F6F2EA]/70 animate-[loaderOrbitReverse_2.6s_linear_infinite]"
+              className="absolute inset-2.5 rounded-full border border-[#FFE6A0]/20 border-b-[#FFE6A0]/80 animate-[loaderOrbitReverse_2.6s_linear_infinite]"
             />
-            <span className="relative h-14 w-14 overflow-hidden rounded-sm bg-[#071F3A] ring-1 ring-white/25 shadow-lg flex items-center justify-center">
-              <img
-                src="/assets/aistudio/IMG_20261206_120300_387_52be3dc8.jpg"
-                alt="CREATIVE FUTURE FURNITURE official emblem"
-                className="h-full w-full object-contain"
-                referrerPolicy="no-referrer"
-              />
-            </span>
+            <BrandLogo size="lg" showTextLockup={false} />
           </div>
 
           <div className="mt-6 space-y-1.5">
             <p className="font-sans text-xs sm:text-sm font-semibold tracking-[0.28em] text-white uppercase">
               {t.brand.name}
             </p>
-            <p className="font-display text-xl sm:text-2xl italic text-[#F6F2EA]/90">
+            <p className="font-display text-xl sm:text-2xl italic text-[#FFE6A0]">
               {t.brand.tagline}
             </p>
-            <p className="text-[10px] sm:text-[11px] tracking-[0.12em] sm:tracking-[0.18em] uppercase text-[#C5C8CC]/80 pt-0.5 whitespace-nowrap">
+            <p className="text-[10px] sm:text-[11px] tracking-[0.12em] sm:tracking-[0.18em] uppercase text-[#FFE6A0]/85 pt-0.5 whitespace-nowrap">
               {t.brand.location} · {t.brand.established}
             </p>
           </div>
@@ -93,7 +87,7 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
             aria-hidden="true"
             className="mt-7 h-[2px] w-44 overflow-hidden bg-white/15"
           >
-            <div className="h-full w-1/2 bg-gradient-to-r from-transparent via-[#C43D36] to-[#F6F2EA] animate-[loaderLineSweep_1.15s_ease-in-out_infinite]" />
+            <div className="h-full w-1/2 bg-gradient-to-r from-transparent via-[#D99A00] to-[#FFE6A0] animate-[loaderLineSweep_1.15s_ease-in-out_infinite]" />
           </div>
         </div>
       </div>
@@ -105,35 +99,28 @@ export const ShowroomLoader: React.FC<ShowroomLoaderProps> = ({
       role="status"
       aria-live="polite"
       aria-label={t.nav.loadingShowcase}
-      className="min-h-screen bg-[#F6F2EA] flex flex-col items-center justify-center px-4 py-16 text-center"
+      className="min-h-screen bg-[#FFF7E3] flex flex-col items-center justify-center px-4 py-16 text-center"
     >
       <div className="relative h-22 w-22 flex items-center justify-center">
         <span
           aria-hidden="true"
-          className="absolute inset-0 rounded-full border border-[#0B2D52]/15 border-t-[#0B2D52] border-r-[#C43D36] animate-[loaderOrbitSlow_1.4s_cubic-bezier(0.45,0.05,0.55,0.95)_infinite]"
+          className="absolute inset-0 rounded-full border border-[#D99A00]/25 border-t-[#D99A00] border-r-[#704400] animate-[loaderOrbitSlow_1.4s_cubic-bezier(0.45,0.05,0.55,0.95)_infinite]"
         />
         <span
           aria-hidden="true"
-          className="absolute inset-2 rounded-full border border-[#C5C8CC]/45 border-b-[#C43D36]/80 animate-[loaderOrbitReverse_2.2s_linear_infinite]"
+          className="absolute inset-2 rounded-full border border-[#E6C66B]/55 border-b-[#D99A00]/90 animate-[loaderOrbitReverse_2.2s_linear_infinite]"
         />
-        <span className="relative h-11 w-11 overflow-hidden rounded-sm bg-[#0B2D52] ring-1 ring-[#0B2D52]/20 shadow-sm flex items-center justify-center">
-          <img
-            src="/assets/aistudio/IMG_20261206_120300_387_52be3dc8.jpg"
-            alt="CREATIVE FUTURE FURNITURE"
-            className="h-full w-full object-contain"
-            referrerPolicy="no-referrer"
-          />
-        </span>
+        <BrandLogo size="md" showTextLockup={false} />
       </div>
 
-      <p className="mt-5 font-display text-xl font-semibold text-[#0B2D52]">
+      <p className="mt-5 font-display text-xl font-semibold text-[#482B00]">
         {t.nav.loadingShowcase}
       </p>
       <div
         aria-hidden="true"
-        className="mt-3 h-[2px] w-32 overflow-hidden bg-[#0B2D52]/12"
+        className="mt-3 h-[2px] w-32 overflow-hidden bg-[#D99A00]/18"
       >
-        <div className="h-full w-1/2 bg-gradient-to-r from-transparent via-[#C43D36] to-[#0B2D52] animate-[loaderLineSweep_1.1s_ease-in-out_infinite]" />
+        <div className="h-full w-1/2 bg-gradient-to-r from-transparent via-[#D99A00] to-[#704400] animate-[loaderLineSweep_1.1s_ease-in-out_infinite]" />
       </div>
     </div>
   );
